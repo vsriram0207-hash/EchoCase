@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+# Generated audio can be large; keep it out of git
+data/calls/*.mp3
+data/calls/*.wav
