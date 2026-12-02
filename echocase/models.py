@@ -49,8 +49,9 @@ class Fact(BaseModel):
     currency: str | None = None
     date: Date | None = None
     evidence: list[Evidence] = Field(min_length=1)
-    confidence: float = Field(ge=0, le=1)
-    needs_review: bool = False
+    # Set by code, never by the AI: True only if every quote is found in its cited segments.
+    # Unverified facts go to human review.
+    verified: bool = False
 
 
 class CaseReport(BaseModel):
