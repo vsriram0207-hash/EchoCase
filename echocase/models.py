@@ -1,9 +1,10 @@
 """Core data shapes shared across the pipeline: transcript -> facts -> case report."""
 
 from datetime import date as Date
+from decimal import Decimal
 from enum import StrEnum
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 
 class Speaker(StrEnum):
@@ -20,6 +21,12 @@ class Segment(BaseModel):
     end: float = Field(ge=0)
     text: str
     speaker: Speaker = Speaker.UNKNOWN
+
+    @model_validator(mode="after")
+    def end_not_before_start(self) -> "Segment":
+        if self.end < self.start:
+            raise ValueError("segment end must not be before start")
+        return self
 
 
 class Transcript(BaseModel):
@@ -45,7 +52,7 @@ class FactType(StrEnum):
 class Fact(BaseModel):
     type: FactType
     summary: str
-    amount: float | None = None
+    amount: Decimal | None = None  # Decimal, not float: money must be exact
     currency: str | None = None
     date: Date | None = None
     evidence: list[Evidence] = Field(min_length=1)
