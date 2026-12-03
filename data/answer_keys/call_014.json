@@ -1,0 +1,105 @@
+{
+  "call_id": "call_014",
+  "scenario": {
+    "call_id": "call_014",
+    "seed": 10013,
+    "dispute_type": "unrecognized_charge",
+    "customer_name": "Lena Brook",
+    "agent_name": "Alex",
+    "card_last4": "6300",
+    "merchant": "Zentro Online",
+    "amount": "237.86",
+    "currency": "USD",
+    "transaction_date": "2026-10-30",
+    "resolution_days": 7,
+    "has_unresolved_question": true
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports a charge they did not make.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I found a transaction I don't recognize"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$237.86 at Zentro Online on October 30, 2026.",
+      "amount": "237.86",
+      "currency": "USD",
+      "date": "2026-10-30",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "The charge is $237.86 from Zentro Online, dated October 30, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 7 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've blocked the card ending in 6300 and opened a fraud claim; a replacement card will arrive within 7 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please review your last 30 days of transactions and call us if anything else looks wrong.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please review your last 30 days of transactions and call us if anything else looks wrong"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "unresolved",
+      "summary": "Customer asked about a related fee; agent could not confirm it would be refunded.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            9
+          ],
+          "quote": "Can you waive the late fee I was charged because of this"
+        },
+        {
+          "segment_ids": [
+            10
+          ],
+          "quote": "I can't confirm that today"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

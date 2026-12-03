@@ -1,0 +1,75 @@
+{
+  "call_id": "call_015",
+  "lines": [
+    {
+      "id": 0,
+      "speaker": "agent",
+      "text": "Thank you for calling EchoBank, this is Jamie. How can I help you today?"
+    },
+    {
+      "id": 1,
+      "speaker": "customer",
+      "text": "Hello. I tried to withdraw cash, the machine gave me nothing, and the money left my account."
+    },
+    {
+      "id": 2,
+      "speaker": "agent",
+      "text": "I can help with that. Can you confirm your full name and the last four digits of your card?"
+    },
+    {
+      "id": 3,
+      "speaker": "customer",
+      "text": "Sure, it's Priya Marsh, and the card ends in 4322."
+    },
+    {
+      "id": 4,
+      "speaker": "agent",
+      "text": "Thanks, Priya. Which transaction is it? The amount, merchant and date, please."
+    },
+    {
+      "id": 5,
+      "speaker": "customer",
+      "text": "It's $200.00 at Main Street ATM on August 3, 2026."
+    },
+    {
+      "id": 6,
+      "speaker": "agent",
+      "text": "I can see that on your account."
+    },
+    {
+      "id": 7,
+      "speaker": "agent",
+      "text": "Thanks for waiting. I've opened an ATM claim, and we'll credit you within 3 business days once the machine is balanced."
+    },
+    {
+      "id": 8,
+      "speaker": "agent",
+      "text": "We'll mail you a letter with the outcome of the claim."
+    },
+    {
+      "id": 9,
+      "speaker": "customer",
+      "text": "Can you waive the late fee I was charged because of this?"
+    },
+    {
+      "id": 10,
+      "speaker": "agent",
+      "text": "I can't confirm that today; the fee team reviews those separately."
+    },
+    {
+      "id": 11,
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with?"
+    },
+    {
+      "id": 12,
+      "speaker": "customer",
+      "text": "No, that's all. Thank you."
+    },
+    {
+      "id": 13,
+      "speaker": "agent",
+      "text": "Thanks for calling EchoBank, Priya. Have a good day."
+    }
+  ]
+}

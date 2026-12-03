@@ -1,0 +1,83 @@
+{
+  "call_id": "call_018",
+  "scenario": {
+    "call_id": "call_018",
+    "seed": 10017,
+    "dispute_type": "declined_but_charged",
+    "customer_name": "Theo Quill",
+    "agent_name": "Casey",
+    "card_last4": "6996",
+    "merchant": "QuickFix Auto",
+    "amount": "412.80",
+    "currency": "USD",
+    "transaction_date": "2026-06-06",
+    "resolution_days": 5,
+    "has_unresolved_question": false
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports being charged despite a declined payment.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I was told my payment didn't go through, but I see a charge on my account"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$412.80 at QuickFix Auto on June 6, 2026.",
+      "amount": "412.80",
+      "currency": "USD",
+      "date": "2026-06-06",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "The charge is $412.80 from QuickFix Auto, dated June 6, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 5 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've opened a dispute with QuickFix Auto, and you should hear back within 5 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please provide any additional information about the declined payment and the subsequent charge.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please provide any additional information about the declined payment and the subsequent charge"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "call_id": "call_011",
+  "scenario": {
+    "call_id": "call_011",
+    "seed": 10010,
+    "dispute_type": "charged_after_cancel",
+    "customer_name": "Sam Okafor",
+    "agent_name": "Alex",
+    "card_last4": "5390",
+    "merchant": "FitLoop Gym",
+    "amount": "366.11",
+    "currency": "USD",
+    "transaction_date": "2026-07-07",
+    "resolution_days": 5,
+    "has_unresolved_question": true
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports being charged after cancelling.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I keep getting billed for a service I already cancelled"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$366.11 at FitLoop Gym on July 7, 2026.",
+      "amount": "366.11",
+      "currency": "USD",
+      "date": "2026-07-07",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "It's $366.11 at FitLoop Gym on July 7, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 5 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've disputed the charge and stopped future payments to FitLoop Gym; expect a credit within 5 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please send us the cancellation confirmation email from FitLoop Gym.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please send us the cancellation confirmation email from FitLoop Gym"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "unresolved",
+      "summary": "Customer asked about a related fee; agent could not confirm it would be refunded.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            9
+          ],
+          "quote": "Can you waive the late fee I was charged because of this"
+        },
+        {
+          "segment_ids": [
+            10
+          ],
+          "quote": "I can't confirm that today"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

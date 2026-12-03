@@ -1,0 +1,83 @@
+{
+  "call_id": "call_003",
+  "scenario": {
+    "call_id": "call_003",
+    "seed": 10002,
+    "dispute_type": "atm_cash_not_dispensed",
+    "customer_name": "Priya Marsh",
+    "agent_name": "Alex",
+    "card_last4": "9766",
+    "merchant": "Main Street ATM",
+    "amount": "200.00",
+    "currency": "USD",
+    "transaction_date": "2026-06-14",
+    "resolution_days": 3,
+    "has_unresolved_question": false
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports ATM debited account but gave no cash.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I tried to withdraw cash, the machine gave me nothing"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$200.00 at Main Street ATM on June 14, 2026.",
+      "amount": "200.00",
+      "currency": "USD",
+      "date": "2026-06-14",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "It's $200.00 at Main Street ATM on June 14, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 3 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've opened an ATM claim, and we'll credit you within 3 business days once the machine is balanced"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "We'll mail you a letter with the outcome of the claim.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "We'll mail you a letter with the outcome of the claim"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

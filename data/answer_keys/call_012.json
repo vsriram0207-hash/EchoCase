@@ -1,0 +1,83 @@
+{
+  "call_id": "call_012",
+  "scenario": {
+    "call_id": "call_012",
+    "seed": 10011,
+    "dispute_type": "declined_but_charged",
+    "customer_name": "Theo Quill",
+    "agent_name": "Jamie",
+    "card_last4": "4824",
+    "merchant": "QuickFix Auto",
+    "amount": "102.51",
+    "currency": "USD",
+    "transaction_date": "2026-06-16",
+    "resolution_days": 7,
+    "has_unresolved_question": false
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports being charged despite a declined payment.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "my card was declined but the merchant still charged me"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$102.51 at QuickFix Auto on June 16, 2026.",
+      "amount": "102.51",
+      "currency": "USD",
+      "date": "2026-06-16",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "QuickFix Auto, $102.51, on June 16, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 7 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've opened a dispute with QuickFix Auto, and you should hear back within 7 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please provide any additional information about the declined payment and the subsequent charge.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please provide any additional information about the declined payment and the subsequent charge"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

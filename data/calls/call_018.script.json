@@ -1,0 +1,65 @@
+{
+  "call_id": "call_018",
+  "lines": [
+    {
+      "id": 0,
+      "speaker": "agent",
+      "text": "Thank you for calling EchoBank, this is Casey. How can I help you today?"
+    },
+    {
+      "id": 1,
+      "speaker": "customer",
+      "text": "Hello. I was told my payment didn't go through, but I see a charge on my account."
+    },
+    {
+      "id": 2,
+      "speaker": "agent",
+      "text": "I can help with that. Can you confirm your full name and the last four digits of your card?"
+    },
+    {
+      "id": 3,
+      "speaker": "customer",
+      "text": "Sure, it's Theo Quill, and the card ends in 6996."
+    },
+    {
+      "id": 4,
+      "speaker": "agent",
+      "text": "Thanks, Theo. Which transaction is it? The amount, merchant and date, please."
+    },
+    {
+      "id": 5,
+      "speaker": "customer",
+      "text": "Sure. The charge is $412.80 from QuickFix Auto, dated June 6, 2026."
+    },
+    {
+      "id": 6,
+      "speaker": "agent",
+      "text": "I can see that on your account."
+    },
+    {
+      "id": 7,
+      "speaker": "agent",
+      "text": "Thanks for waiting. I've opened a dispute with QuickFix Auto, and you should hear back within 5 business days."
+    },
+    {
+      "id": 8,
+      "speaker": "agent",
+      "text": "Please provide any additional information about the declined payment and the subsequent charge."
+    },
+    {
+      "id": 9,
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with?"
+    },
+    {
+      "id": 10,
+      "speaker": "customer",
+      "text": "No, that's all. Thank you."
+    },
+    {
+      "id": 11,
+      "speaker": "agent",
+      "text": "Thanks for calling EchoBank, Theo. Have a good day."
+    }
+  ]
+}

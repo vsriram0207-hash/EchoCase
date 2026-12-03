@@ -1,0 +1,105 @@
+{
+  "call_id": "call_006",
+  "scenario": {
+    "call_id": "call_006",
+    "seed": 10005,
+    "dispute_type": "declined_but_charged",
+    "customer_name": "Lena Brook",
+    "agent_name": "Alex",
+    "card_last4": "4499",
+    "merchant": "MetroRide Taxi",
+    "amount": "353.95",
+    "currency": "USD",
+    "transaction_date": "2026-07-15",
+    "resolution_days": 3,
+    "has_unresolved_question": true
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports being charged despite a declined payment.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I was told my payment didn't go through, but I see a charge on my account"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$353.95 at MetroRide Taxi on July 15, 2026.",
+      "amount": "353.95",
+      "currency": "USD",
+      "date": "2026-07-15",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "It's $353.95 at MetroRide Taxi on July 15, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 3 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've opened a dispute with MetroRide Taxi, and you should hear back within 3 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please provide any additional information about the declined payment and the subsequent charge.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please provide any additional information about the declined payment and the subsequent charge"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "unresolved",
+      "summary": "Customer asked about a related fee; agent could not confirm it would be refunded.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            9
+          ],
+          "quote": "Can you waive the late fee I was charged because of this"
+        },
+        {
+          "segment_ids": [
+            10
+          ],
+          "quote": "I can't confirm that today"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}
