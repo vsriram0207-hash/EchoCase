@@ -7,3 +7,7 @@ __pycache__/
 # Generated audio can be large; keep it out of git
 data/calls/*.mp3
 data/calls/*.wav
+
+# Editor and Claude Code working folders
+.vscode/
+.claude/worktrees/
