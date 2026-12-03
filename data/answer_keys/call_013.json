@@ -1,0 +1,105 @@
+{
+  "call_id": "call_013",
+  "scenario": {
+    "call_id": "call_013",
+    "seed": 10012,
+    "dispute_type": "duplicate_charge",
+    "customer_name": "Lena Brook",
+    "agent_name": "Alex",
+    "card_last4": "1281",
+    "merchant": "Pixel Electronics",
+    "amount": "303.28",
+    "currency": "USD",
+    "transaction_date": "2026-02-14",
+    "resolution_days": 3,
+    "has_unresolved_question": true
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports being charged twice for one purchase.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I see the same charge two times on my statement"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$303.28 at Pixel Electronics on February 14, 2026.",
+      "amount": "303.28",
+      "currency": "USD",
+      "date": "2026-02-14",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "The charge is $303.28 from Pixel Electronics, dated February 14, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 3 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've filed a dispute for the duplicate charge, and you'll get a provisional credit within 3 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "We'll email you a dispute confirmation with a case number today.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "We'll email you a dispute confirmation with a case number today"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "unresolved",
+      "summary": "Customer asked about a related fee; agent could not confirm it would be refunded.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            9
+          ],
+          "quote": "Will I also get back the overdraft fee this caused"
+        },
+        {
+          "segment_ids": [
+            10
+          ],
+          "quote": "I can't confirm that today"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

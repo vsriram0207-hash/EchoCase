@@ -1,0 +1,105 @@
+{
+  "call_id": "call_017",
+  "scenario": {
+    "call_id": "call_017",
+    "seed": 10016,
+    "dispute_type": "charged_after_cancel",
+    "customer_name": "Sam Okafor",
+    "agent_name": "Alex",
+    "card_last4": "0788",
+    "merchant": "StreamBox Plus",
+    "amount": "303.56",
+    "currency": "USD",
+    "transaction_date": "2026-06-28",
+    "resolution_days": 7,
+    "has_unresolved_question": true
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports being charged after cancelling.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I keep getting billed for a service I already cancelled"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$303.56 at StreamBox Plus on June 28, 2026.",
+      "amount": "303.56",
+      "currency": "USD",
+      "date": "2026-06-28",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "The charge is $303.56 from StreamBox Plus, dated June 28, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 7 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've disputed the charge and stopped future payments to StreamBox Plus; expect a credit within 7 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please send us the cancellation confirmation email from StreamBox Plus.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please send us the cancellation confirmation email from StreamBox Plus"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "unresolved",
+      "summary": "Customer asked about a related fee; agent could not confirm it would be refunded.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            9
+          ],
+          "quote": "Will I also get back the overdraft fee this caused"
+        },
+        {
+          "segment_ids": [
+            10
+          ],
+          "quote": "I can't confirm that today"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

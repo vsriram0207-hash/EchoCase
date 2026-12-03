@@ -1,0 +1,83 @@
+{
+  "call_id": "call_002",
+  "scenario": {
+    "call_id": "call_002",
+    "seed": 10001,
+    "dispute_type": "unrecognized_charge",
+    "customer_name": "Jordan Vale",
+    "agent_name": "Alex",
+    "card_last4": "6897",
+    "merchant": "QuickCart Store",
+    "amount": "238.49",
+    "currency": "USD",
+    "transaction_date": "2026-08-04",
+    "resolution_days": 3,
+    "has_unresolved_question": false
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports a charge they did not make.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I found a transaction I don't recognize"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$238.49 at QuickCart Store on August 4, 2026.",
+      "amount": "238.49",
+      "currency": "USD",
+      "date": "2026-08-04",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "It's $238.49 at QuickCart Store on August 4, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 3 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've blocked the card ending in 6897 and opened a fraud claim; a replacement card will arrive within 3 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please review your last 30 days of transactions and call us if anything else looks wrong.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please review your last 30 days of transactions and call us if anything else looks wrong"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "call_id": "call_016",
+  "lines": [
+    {
+      "id": 0,
+      "speaker": "agent",
+      "text": "Thank you for calling EchoBank, this is Jamie. How can I help you today?"
+    },
+    {
+      "id": 1,
+      "speaker": "customer",
+      "text": "Hi, I returned an order weeks ago and never got my refund."
+    },
+    {
+      "id": 2,
+      "speaker": "agent",
+      "text": "I can help with that. Can you confirm your full name and the last four digits of your card?"
+    },
+    {
+      "id": 3,
+      "speaker": "customer",
+      "text": "Sure, it's Priya Marsh, and the card ends in 9215."
+    },
+    {
+      "id": 4,
+      "speaker": "agent",
+      "text": "Thanks, Priya. Which transaction is it? The amount, merchant and date, please."
+    },
+    {
+      "id": 5,
+      "speaker": "customer",
+      "text": "It's $90.48 at SkyTrail Airlines on July 27, 2026."
+    },
+    {
+      "id": 6,
+      "speaker": "agent",
+      "text": "I can see that on your account."
+    },
+    {
+      "id": 7,
+      "speaker": "agent",
+      "text": "Thanks for waiting. I've opened a dispute with SkyTrail Airlines, and you should hear back within 7 business days."
+    },
+    {
+      "id": 8,
+      "speaker": "agent",
+      "text": "Please email us your return receipt so we can add it to the case."
+    },
+    {
+      "id": 9,
+      "speaker": "customer",
+      "text": "Can you waive the late fee I was charged because of this?"
+    },
+    {
+      "id": 10,
+      "speaker": "agent",
+      "text": "I'm sorry, I'm not able to promise that on this call. It's a separate review."
+    },
+    {
+      "id": 11,
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with?"
+    },
+    {
+      "id": 12,
+      "speaker": "customer",
+      "text": "No, that's all. Thank you."
+    },
+    {
+      "id": 13,
+      "speaker": "agent",
+      "text": "Thanks for calling EchoBank, Priya. Have a good day."
+    }
+  ]
+}

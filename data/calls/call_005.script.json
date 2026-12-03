@@ -1,0 +1,65 @@
+{
+  "call_id": "call_005",
+  "lines": [
+    {
+      "id": 0,
+      "speaker": "agent",
+      "text": "Thank you for calling EchoBank, this is Alex. How can I help you today?"
+    },
+    {
+      "id": 1,
+      "speaker": "customer",
+      "text": "Hello. I keep getting billed for a service I already cancelled."
+    },
+    {
+      "id": 2,
+      "speaker": "agent",
+      "text": "I can help with that. Can you confirm your full name and the last four digits of your card?"
+    },
+    {
+      "id": 3,
+      "speaker": "customer",
+      "text": "Sure, it's Lena Brook, and the card ends in 8674."
+    },
+    {
+      "id": 4,
+      "speaker": "agent",
+      "text": "Thanks, Lena. Which transaction is it? The amount, merchant and date, please."
+    },
+    {
+      "id": 5,
+      "speaker": "customer",
+      "text": "Let me check... FitLoop Gym, $402.59, on July 18, 2026. That's the one."
+    },
+    {
+      "id": 6,
+      "speaker": "agent",
+      "text": "I can see that on your account."
+    },
+    {
+      "id": 7,
+      "speaker": "agent",
+      "text": "Okay, here's what I've done. I've disputed the charge and stopped future payments to FitLoop Gym; expect a credit within 3 business days."
+    },
+    {
+      "id": 8,
+      "speaker": "agent",
+      "text": "Please send us the cancellation confirmation email from FitLoop Gym."
+    },
+    {
+      "id": 9,
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with?"
+    },
+    {
+      "id": 10,
+      "speaker": "customer",
+      "text": "No, that's all. Thank you."
+    },
+    {
+      "id": 11,
+      "speaker": "agent",
+      "text": "Thanks for calling EchoBank, Lena. Have a good day."
+    }
+  ]
+}

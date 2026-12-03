@@ -1,0 +1,83 @@
+{
+  "call_id": "call_010",
+  "scenario": {
+    "call_id": "call_010",
+    "seed": 10009,
+    "dispute_type": "refund_not_received",
+    "customer_name": "Priya Marsh",
+    "agent_name": "Riley",
+    "card_last4": "1810",
+    "merchant": "Northwind Apparel",
+    "amount": "213.88",
+    "currency": "USD",
+    "transaction_date": "2026-09-13",
+    "resolution_days": 10,
+    "has_unresolved_question": false
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports a promised refund was never received.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "a merchant promised me a refund and it never arrived"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$213.88 at Northwind Apparel on September 13, 2026.",
+      "amount": "213.88",
+      "currency": "USD",
+      "date": "2026-09-13",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "It's $213.88 at Northwind Apparel on September 13, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 10 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've opened a dispute with Northwind Apparel, and you should hear back within 10 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please email us your return receipt so we can add it to the case.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please email us your return receipt so we can add it to the case"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "call_id": "call_005",
+  "scenario": {
+    "call_id": "call_005",
+    "seed": 10004,
+    "dispute_type": "charged_after_cancel",
+    "customer_name": "Lena Brook",
+    "agent_name": "Alex",
+    "card_last4": "8674",
+    "merchant": "FitLoop Gym",
+    "amount": "402.59",
+    "currency": "USD",
+    "transaction_date": "2026-07-18",
+    "resolution_days": 3,
+    "has_unresolved_question": false
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports being charged after cancelling.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I keep getting billed for a service I already cancelled"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$402.59 at FitLoop Gym on July 18, 2026.",
+      "amount": "402.59",
+      "currency": "USD",
+      "date": "2026-07-18",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "FitLoop Gym, $402.59, on July 18, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 3 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've disputed the charge and stopped future payments to FitLoop Gym; expect a credit within 3 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please send us the cancellation confirmation email from FitLoop Gym.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please send us the cancellation confirmation email from FitLoop Gym"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

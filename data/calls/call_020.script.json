@@ -1,0 +1,75 @@
+{
+  "call_id": "call_020",
+  "lines": [
+    {
+      "id": 0,
+      "speaker": "agent",
+      "text": "Thank you for calling EchoBank, this is Alex. How can I help you today?"
+    },
+    {
+      "id": 1,
+      "speaker": "customer",
+      "text": "Hello, I found a transaction I don't recognize on my account."
+    },
+    {
+      "id": 2,
+      "speaker": "agent",
+      "text": "I can help with that. Can you confirm your full name and the last four digits of your card?"
+    },
+    {
+      "id": 3,
+      "speaker": "customer",
+      "text": "Sure, it's Lena Brook, and the card ends in 8798."
+    },
+    {
+      "id": 4,
+      "speaker": "agent",
+      "text": "Thanks, Lena. Which transaction is it? The amount, merchant and date, please."
+    },
+    {
+      "id": 5,
+      "speaker": "customer",
+      "text": "Sure. The charge is $329.17 from QuickCart Store, dated May 7, 2026."
+    },
+    {
+      "id": 6,
+      "speaker": "agent",
+      "text": "I can see that on your account."
+    },
+    {
+      "id": 7,
+      "speaker": "agent",
+      "text": "Okay, here's what I've done. I've blocked the card ending in 8798 and opened a fraud claim; a replacement card will arrive within 5 business days."
+    },
+    {
+      "id": 8,
+      "speaker": "agent",
+      "text": "Please review your last 30 days of transactions and call us if anything else looks wrong."
+    },
+    {
+      "id": 9,
+      "speaker": "customer",
+      "text": "Will I also get back the overdraft fee this caused?"
+    },
+    {
+      "id": 10,
+      "speaker": "agent",
+      "text": "I can't confirm that today; the fee team reviews those separately."
+    },
+    {
+      "id": 11,
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with?"
+    },
+    {
+      "id": 12,
+      "speaker": "customer",
+      "text": "No, that's all. Thank you."
+    },
+    {
+      "id": 13,
+      "speaker": "agent",
+      "text": "Thanks for calling EchoBank, Lena. Have a good day."
+    }
+  ]
+}

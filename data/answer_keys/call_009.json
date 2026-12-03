@@ -1,0 +1,83 @@
+{
+  "call_id": "call_009",
+  "scenario": {
+    "call_id": "call_009",
+    "seed": 10008,
+    "dispute_type": "atm_cash_not_dispensed",
+    "customer_name": "Lena Brook",
+    "agent_name": "Casey",
+    "card_last4": "4864",
+    "merchant": "Airport Terminal ATM",
+    "amount": "60.00",
+    "currency": "USD",
+    "transaction_date": "2026-06-04",
+    "resolution_days": 3,
+    "has_unresolved_question": false
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports ATM debited account but gave no cash.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "the ATM didn't give me my cash but my account was still debited"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$60.00 at Airport Terminal ATM on June 4, 2026.",
+      "amount": "60.00",
+      "currency": "USD",
+      "date": "2026-06-04",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "The charge is $60.00 from Airport Terminal ATM, dated June 4, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 3 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've opened an ATM claim, and we'll credit you within 3 business days once the machine is balanced"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "We'll mail you a letter with the outcome of the claim.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "We'll mail you a letter with the outcome of the claim"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

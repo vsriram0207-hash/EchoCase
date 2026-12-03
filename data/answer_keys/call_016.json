@@ -1,0 +1,105 @@
+{
+  "call_id": "call_016",
+  "scenario": {
+    "call_id": "call_016",
+    "seed": 10015,
+    "dispute_type": "refund_not_received",
+    "customer_name": "Priya Marsh",
+    "agent_name": "Jamie",
+    "card_last4": "9215",
+    "merchant": "SkyTrail Airlines",
+    "amount": "90.48",
+    "currency": "USD",
+    "transaction_date": "2026-07-27",
+    "resolution_days": 7,
+    "has_unresolved_question": true
+  },
+  "facts": [
+    {
+      "type": "complaint",
+      "summary": "Customer reports a promised refund was never received.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            1
+          ],
+          "quote": "I returned an order weeks ago and never got my refund"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "transaction",
+      "summary": "$90.48 at SkyTrail Airlines on July 27, 2026.",
+      "amount": "90.48",
+      "currency": "USD",
+      "date": "2026-07-27",
+      "evidence": [
+        {
+          "segment_ids": [
+            5
+          ],
+          "quote": "It's $90.48 at SkyTrail Airlines on July 27, 2026"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "commitment",
+      "summary": "Agent promised resolution within 7 business days.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            7
+          ],
+          "quote": "I've opened a dispute with SkyTrail Airlines, and you should hear back within 7 business days"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "follow_up",
+      "summary": "Please email us your return receipt so we can add it to the case.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            8
+          ],
+          "quote": "Please email us your return receipt so we can add it to the case"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "type": "unresolved",
+      "summary": "Customer asked about a related fee; agent could not confirm it would be refunded.",
+      "amount": null,
+      "currency": null,
+      "date": null,
+      "evidence": [
+        {
+          "segment_ids": [
+            9
+          ],
+          "quote": "Can you waive the late fee I was charged because of this"
+        },
+        {
+          "segment_ids": [
+            10
+          ],
+          "quote": "I'm not able to promise that on this call"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

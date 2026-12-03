@@ -1,0 +1,75 @@
+{
+  "call_id": "call_019",
+  "lines": [
+    {
+      "id": 0,
+      "speaker": "agent",
+      "text": "Thank you for calling EchoBank, this is Morgan. How can I help you today?"
+    },
+    {
+      "id": 1,
+      "speaker": "customer",
+      "text": "Hi, I was charged twice for the same purchase and I need one reversed."
+    },
+    {
+      "id": 2,
+      "speaker": "agent",
+      "text": "I can help with that. Can you confirm your full name and the last four digits of your card?"
+    },
+    {
+      "id": 3,
+      "speaker": "customer",
+      "text": "Sure, it's Priya Marsh, and the card ends in 6054."
+    },
+    {
+      "id": 4,
+      "speaker": "agent",
+      "text": "Thanks, Priya. Which transaction is it? The amount, merchant and date, please."
+    },
+    {
+      "id": 5,
+      "speaker": "customer",
+      "text": "It's $349.44 at Pixel Electronics on April 13, 2026."
+    },
+    {
+      "id": 6,
+      "speaker": "agent",
+      "text": "I can see that on your account."
+    },
+    {
+      "id": 7,
+      "speaker": "agent",
+      "text": "Alright. I've filed a dispute for the duplicate charge, and you'll get a provisional credit within 3 business days."
+    },
+    {
+      "id": 8,
+      "speaker": "agent",
+      "text": "We'll email you a dispute confirmation with a case number today."
+    },
+    {
+      "id": 9,
+      "speaker": "customer",
+      "text": "Will I also get back the overdraft fee this caused?"
+    },
+    {
+      "id": 10,
+      "speaker": "agent",
+      "text": "I can't confirm that today; the fee team reviews those separately."
+    },
+    {
+      "id": 11,
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with?"
+    },
+    {
+      "id": 12,
+      "speaker": "customer",
+      "text": "No, that's all. Thank you."
+    },
+    {
+      "id": 13,
+      "speaker": "agent",
+      "text": "Thanks for calling EchoBank, Priya. Have a good day."
+    }
+  ]
+}
